@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ramya R — Engineering student focused on Artificial Intelligence, Data Science and practical problem-solving.">
+  <meta name="theme-color" content="#edf1ff">
+  <title>Ramya R | AI & Data Science Engineering Student</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17243b;
+      --muted: #59677d;
+      --accent: #5269a9;
+      --accent-dark: #344b88;
+      --paper: rgba(255,255,255,.78);
+      --white: #fff;
+      --shadow: 0 22px 70px rgba(39, 55, 93, .10);
+      --radius: 26px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+      background:
+        radial-gradient(ellipse at 12% 8%, rgba(178, 196, 255, .58), transparent 34%),
+        radial-gradient(ellipse at 92% 22%, rgba(218, 201, 255, .46), transparent 31%),
+        linear-gradient(135deg, #f4f6ff 0%, #edf1fb 48%, #f8f5ff 100%);
+      min-height: 100vh;
+    }
+    a { color: var(--accent-dark); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    a:hover { color: #243a78; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #7188d4; outline-offset: 4px; border-radius: 8px; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:26px 0; }
+    .brand { font-weight:800; letter-spacing:-.04em; font-size:1.08rem; text-decoration:none; color:var(--ink); }
+    .nav-links { display:flex; flex-wrap:wrap; gap:22px; align-items:center; }
+    .nav-links a { color:var(--muted); text-decoration:none; font-size:.92rem; font-weight:600; }
+    .nav-links a:hover { color:var(--ink); }
+    .hero { display:grid; grid-template-columns:1.45fr .75fr; gap:34px; align-items:center; padding:78px 0 66px; }
+    .hero h1 { font-size:clamp(3rem, 7vw, 5.6rem); line-height:.99; letter-spacing:-.075em; margin:0 0 22px; max-width:760px; }
+    .hero h1 span { color:var(--accent); }
+    .lead { color:#43516a; font-size:clamp(1.08rem, 2vw, 1.28rem); max-width:680px; margin:0 0 28px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; }
+    .button { display:inline-flex; align-items:center; justify-content:center; padding:12px 19px; border-radius:999px; font-weight:700; text-decoration:none; transition:transform .18s ease, box-shadow .18s ease; }
+    .button:hover { transform:translateY(-2px); }
+    .primary { background:var(--ink); color:#fff; box-shadow:0 10px 25px rgba(23,36,59,.18); }
+    .primary:hover { color:#fff; }
+    .secondary { background:rgba(255,255,255,.72); color:var(--ink); }
+    .profile-card { background:linear-gradient(150deg, rgba(255,255,255,.88), rgba(238,242,255,.82)); border-radius:32px; padding:30px; box-shadow:var(--shadow); min-height:310px; display:flex; flex-direction:column; justify-content:space-between; }
+    .monogram { width:84px; height:84px; display:grid; place-items:center; border-radius:26px; background:linear-gradient(135deg,#7187c8,#b9a8e8); color:white; font-size:2rem; font-weight:800; letter-spacing:-.06em; }
+    .profile-card h2 { font-size:1.5rem; letter-spacing:-.04em; margin:25px 0 4px; }
+    .profile-card p { color:var(--muted); margin:0; }
+    .section { padding:34px 0; }
+    .section h2 { font-size:clamp(1.8rem, 4vw, 2.5rem); letter-spacing:-.055em; margin:0 0 20px; }
+    .section-intro { color:var(--muted); max-width:760px; margin:-8px 0 24px; }
+    .panel { background:var(--paper); border:1px solid rgba(255,255,255,.82); border-radius:var(--radius); padding:28px; box-shadow:var(--shadow); backdrop-filter:blur(12px); }
+    .about-grid { display:grid; grid-template-columns:1.2fr .8fr; gap:20px; }
+    .about-grid p { margin:0; color:#46546c; }
+    .facts { display:grid; gap:14px; }
+    .fact strong { display:block; font-size:.92rem; color:var(--ink); }
+    .fact span { color:var(--muted); }
+    .skill-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .skill-card h3, .project h3 { margin:0 0 10px; font-size:1.12rem; letter-spacing:-.025em; }
+    .skill-card p { margin:0; color:var(--muted); }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+    .tag { display:inline-flex; background:#edf0fb; color:#394d83; border-radius:999px; padding:6px 11px; font-size:.84rem; font-weight:650; }
+    .project-list { display:grid; gap:16px; }
+    .project { display:grid; grid-template-columns:1fr auto; gap:20px; align-items:start; }
+    .project p { margin:0; color:var(--muted); max-width:760px; }
+    .project-type { background:#edf0fb; color:#43578f; border-radius:999px; padding:7px 12px; font-size:.78rem; font-weight:700; white-space:nowrap; }
+    .education { display:flex; justify-content:space-between; align-items:flex-start; gap:20px; }
+    .education p { color:var(--muted); margin:5px 0 0; }
+    .contact { display:flex; flex-wrap:wrap; gap:14px; }
+    .contact a { font-weight:700; }
+    footer { padding:48px 0 34px; color:var(--muted); font-size:.9rem; }
+    .footer-inner { display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap; }
+    @media (max-width:760px) {
+      .nav { align-items:flex-start; flex-direction:column; }
+      .nav-links { gap:14px; }
+      .hero { grid-template-columns:1fr; padding:48px 0 42px; }
+      .profile-card { min-height:230px; }
+      .about-grid, .skill-grid { grid-template-columns:1fr; }
+      .project { grid-template-columns:1fr; }
+      .education { flex-direction:column; }
+    }
+    @media print {
+      body { background:#fff; color:#111827; }
+      .wrap { width:100%; }
+      .nav, .actions, footer { display:none !important; }
+      .hero { display:block; padding:12px 0 20px; }
+      .hero h1 { font-size:34pt; }
+      .profile-card { display:none; }
+      .panel { box-shadow:none; background:#fff; border:0; padding:12px 0; }
+      .section { padding:12px 0; break-inside:avoid; }
+      a { color:#111827; text-decoration:none; }
+      .tag { background:#f1f3f7; color:#111827; }
+    }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .button { transition:none; } }
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#top">Ramya R.</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero" aria-labelledby="intro-title">
+      <div>
+        <h1 id="intro-title">Curious mind.<br><span>Data-driven</span> thinking.</h1>
+        <p class="lead">I'm Ramya, an Artificial Intelligence and Data Science engineering student interested in using technology, data and thoughtful problem-solving to build useful solutions.</p>
+        <div class="actions">
+          <a class="button primary" href="https://www.linkedin.com/in/ramya-r-b0705a38b/" target="_blank" rel="noopener noreferrer">View LinkedIn</a>
+          <a class="button secondary" href="https://github.com/amyy-13" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+          <button class="button secondary" type="button" onclick="window.print()">Save as PDF</button>
+        </div>
+      </div>
+      <aside class="profile-card" aria-label="Profile summary">
+        <div class="monogram" aria-hidden="true">RR</div>
+        <div>
+          <h2>Ramya R.</h2>
+          <p>Engineering Student · AI &amp; Data Science</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="about">
+      <h2>About</h2>
+      <div class="about-grid">
+        <div class="panel">
+          <p>I'm a second-year engineering student building a foundation in programming, artificial intelligence and data science. I enjoy learning by working through practical problems, collaborating on academic projects and exploring how technology can address everyday challenges. My current focus is strengthening my technical fundamentals and developing projects that connect problem-solving with real-world needs.</p>
+        </div>
+        <div class="panel facts">
+          <div class="fact"><strong>Academic focus</strong><span>Artificial Intelligence &amp; Data Science</span></div>
+          <div class="fact"><strong>Career interest</strong><span>Data Science and applied AI</span></div>
+          <div class="fact"><strong>Approach</strong><span>Continuous learning · Practical projects · Collaboration</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <h2>Technical skills &amp; interests</h2>
+      <p class="section-intro">A developing skill set, with emphasis on programming fundamentals and data-focused problem-solving.</p>
+      <div class="skill-grid">
+        <article class="panel skill-card">
+          <h3>Programming</h3>
+          <p>Languages being studied and practised through coursework and exercises.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">C</span></div>
+        </article>
+        <article class="panel skill-card">
+          <h3>Core interests</h3>
+          <p>Areas I'm exploring as I build my engineering foundation.</p>
+          <div class="tags"><span class="tag">Data Science</span><span class="tag">Artificial Intelligence</span><span class="tag">Problem-solving</span></div>
+        </article>
+        <article class="panel skill-card">
+          <h3>Academic foundations</h3>
+          <p>Coursework and practice in core computing concepts.</p>
+          <div class="tags"><span class="tag">Data Structures</span><span class="tag">OOP</span><span class="tag">Operating Systems</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2>Selected projects</h2>
+      <p class="section-intro">Academic and community-focused work demonstrating an interest in applying technology to practical problems.</p>
+      <div class="project-list">
+        <article class="panel project">
+          <div>
+            <h3>Food Donation &amp; Food Waste Reduction System</h3>
+            <p>Third-semester team project exploring a platform to connect people with surplus food to NGOs and communities in need. The concept includes food availability details and shelf-life information to support safer, more timely donations. Currently in the planning and foundation stage.</p>
+          </div>
+          <span class="project-type">Academic project</span>
+        </article>
+        <article class="panel project">
+          <div>
+            <h3>Supporting Local Artisans Preserve Their Handmade Crafts</h3>
+            <p>Community-focused project involving conversations with local artisans about the opportunities and challenges of running small businesses, alongside a prototype website concept to help artisans showcase and sell handmade products.</p>
+          </div>
+          <span class="project-type">Community project</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <h2>Education</h2>
+      <div class="panel education">
+        <div>
+          <h3>BGS College of Engineering and Technology</h3>
+          <p>Bachelor of Engineering · Artificial Intelligence &amp; Data Science</p>
+        </div>
+        <span class="project-type">Second-year student</span>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Let's connect</h2>
+      <div class="panel">
+        <p class="section-intro">For professional conversations, project collaborations and learning opportunities, connect with me here:</p>
+        <div class="contact">
+          <a href="https://www.linkedin.com/in/ramya-r-b0705a38b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/amyy-13" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="footer-inner"><span>© <span id="year">2026</span> Ramya R.</span><span>Designed as a clear, accessible and ATS-conscious profile.</span></div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
